@@ -1,0 +1,345 @@
+export const categories = [
+  { id: 1, name: 'Foods for Kids', slug: 'foods', icon: '🍼' },
+  { id: 2, name: 'Dress for Kids', slug: 'dresses', icon: '👗' },
+  { id: 3, name: 'Essentials for Kids', slug: 'essentials', icon: '🧴' },
+  { id: 4, name: 'Toys for Kids', slug: 'toys', icon: '🧸' }
+]
+
+export const subCategories = {
+  dresses: [
+    { id: 1, name: 'Girls Dresses', slug: 'girls', icon: '👸' },
+    { id: 2, name: 'Boys Dresses', slug: 'boys', icon: '🤴' }
+  ]
+}
+
+export const products = [
+  // FOODS FOR KIDS
+  {
+    id: 1,
+    name: "PediaSure Complete Nutrition",
+    price: 150,
+    image: "https://www.clickoncare.com/cdn/shop/files/810s6W7i3nL._SL1500.jpg?v=1694837556",
+    description: "Complete balanced nutrition for growing children. Clinically proven to help kids grow.",
+    category: "foods",
+    ageGroup: "2-8 years",
+    type: "Nutrition Drink",
+    rating: 4.8,
+    reviews: 456,
+    inStock: true
+  },
+  {
+    id: 2,
+    name: "Cerelac Baby Cereal",
+    price: 180,
+    image: "https://m.media-amazon.com/images/I/819mq6+6NwL.jpg",
+    description: "Nutritious baby cereal with fruits and milk. Perfect first food for babies 6+ months.",
+    category: "foods",
+    ageGroup: "6+ months",
+    type: "Baby Cereal",
+    rating: 4.7,
+    reviews: 324,
+    inStock: true
+  },
+  {
+    id: 3,
+    name: "Junior Horlicks Original",
+    price: 200,
+    image: "https://m.media-amazon.com/images/I/51PhIfOCxKL._UF1000,1000_QL80_.jpg",
+    description: "Health and nutrition drink for growing children. Contains DHA, protein, and essential vitamins.",
+    category: "foods",
+    ageGroup: "2-8 years",
+    type: "Health Drink",
+    rating: 4.6,
+    reviews: 289,
+    inStock: true
+  },
+  {
+    id: 4,
+    name: "Junior Horlicks Chocolate",
+    price: 230,
+    image: "https://i0.wp.com/cibageigy1mg.com/wp-content/uploads/2023/02/Junior-Horlicks-Chocolate-Powder-Stage-1.jpg?fit=500%2C500&ssl=1&w=640",
+    description: "Delicious chocolate flavored health drink. Kids love the taste while getting essential nutrition.",
+    category: "foods",
+    ageGroup: "2-8 years",
+    type: "Health Drink",
+    rating: 4.9,
+    reviews: 567,
+    inStock: true
+  },
+
+  // DRESSES FOR KIDS
+  {
+    id: 5,
+    name: "Baby Onesies Galaxy Car",
+    price: 150,
+    image: "https://www.momshome.in/cdn/shop/files/p3-galaxy_-car-_-shky-blue.-2.jpg?v=1746782896",
+    description: "Adorable galaxy car print onesies in sky blue. Soft cotton fabric perfect for daily wear.",
+    category: "dresses",
+    gender: "unisex",
+    ageGroup: "0-2 years",
+    occasion: "Daily",
+    type: "Onesies",
+    rating: 4.8,
+    reviews: 234,
+    inStock: true
+  },
+  {
+    id: 6,
+    name: "Cute Baby Rompers",
+    price: 400,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRWvyDEQchJM8wK8hRzMtJ6ZEq7IkYqkHNWA&s",
+    description: "Comfortable and stylish rompers for babies. Easy to wear and perfect for playtime.",
+    category: "dresses",
+    gender: "unisex",
+    ageGroup: "0-2 years",
+    occasion: "Play",
+    type: "Rompers",
+    rating: 4.7,
+    reviews: 189,
+    inStock: true
+  },
+  {
+    id: 7,
+    name: "Stylish Dungarees",
+    price: 550,
+    image: "https://www.pinklay.com/cdn/shop/products/K0A4317.jpg?v=1620214912",
+    description: "Trendy dungarees with adjustable straps. Perfect for active toddlers who love to explore.",
+    category: "dresses",
+    gender: "unisex",
+    ageGroup: "1-3 years",
+    occasion: "Casual",
+    type: "Dungarees",
+    rating: 4.6,
+    reviews: 156,
+    inStock: true
+  },
+  {
+    id: 8,
+    name: "Beautiful Frocks",
+    price: 900,
+    image: "https://i.pinimg.com/736x/c1/85/53/c185530254026f7c26f813aee92c4d93.jpg",
+    description: "Elegant frocks with beautiful patterns. Perfect for special occasions and parties.",
+    category: "dresses",
+    gender: "girls",
+    ageGroup: "4-6 years",
+    occasion: "Party",
+    type: "Frocks",
+    rating: 4.9,
+    reviews: 298,
+    inStock: true
+  },
+  {
+    id: 9,
+    name: "Kids T-Shirts",
+    price: 550,
+    image: "https://www.beawara.com/cdn/shop/products/1_f8f78d4b-f8d1-48a6-8cfb-a401f8a3a910.jpg?v=1752652320",
+    description: "Comfortable cotton t-shirts with fun prints. Perfect for everyday wear and play.",
+    category: "dresses",
+    gender: "unisex",
+    ageGroup: "2-5 years",
+    occasion: "Casual",
+    type: "T-Shirts",
+    rating: 4.5,
+    reviews: 167,
+    inStock: true
+  },
+
+  // ESSENTIALS FOR KIDS
+  {
+    id: 10,
+    name: "Johnson's Baby Powder",
+    price: 100,
+    image: "https://cdn.grofers.com/app/images/products/sliding_image/11357a.jpg?ts=1707463965",
+    description: "Johnson's Baby Powder with gentle talc formula. Keeps baby's skin dry and comfortable.",
+    category: "essentials",
+    ageGroup: "0-2 years",
+    type: "Powder",
+    rating: 4.8,
+    reviews: 567,
+    inStock: true
+  },
+  {
+    id: 11,
+    name: "Johnson's Baby Oil",
+    price: 80,
+    image: "https://images.apollo247.in/pub/media/catalog/product/j/o/joh0026_1-jan25_1_.jpg?tr=q-80,f-webp,w-400,dpr-3,c-at_max%201200w",
+    description: "Johnson's Baby Oil for gentle massage. Clinically proven mild formula for baby's delicate skin.",
+    category: "essentials",
+    ageGroup: "0-2 years",
+    type: "Oil",
+    rating: 4.9,
+    reviews: 789,
+    inStock: true
+  },
+  {
+    id: 12,
+    name: "Johnson's Baby Shampoo",
+    price: 70,
+    image: "https://rukminim3.flixcart.com/image/850/1000/kiqbma80/shampoo/h/p/z/200-baby-no-more-tears-shampoo-johnson-s-original-imafyg5zpkafgn2e.jpeg?q=20&crop=false",
+    description: "Johnson's No More Tears Baby Shampoo. Gentle formula that's as mild to eyes as pure water.",
+    category: "essentials",
+    ageGroup: "0-3 years",
+    type: "Shampoo",
+    rating: 4.7,
+    reviews: 456,
+    inStock: true
+  },
+  {
+    id: 13,
+    name: "Baby Feeding Bottle",
+    price: 50,
+    image: "https://tintbox.in/cdn/shop/files/babyBottleProductImagesSmall1.jpg?v=1741781286",
+    description: "BPA-free feeding bottle with anti-colic nipple. Perfect for newborns and infants.",
+    category: "essentials",
+    ageGroup: "0-12 months",
+    type: "Feeding Bottle",
+    rating: 4.6,
+    reviews: 234,
+    inStock: true
+  },
+  {
+    id: 14,
+    name: "Baby Wipes",
+    price: 100,
+    image: "https://m.media-amazon.com/images/I/41mGXT9yjqL._AC_.jpg",
+    description: "Gentle baby wipes with aloe vera. Perfect for cleaning and freshening baby's skin.",
+    category: "essentials",
+    ageGroup: "0-3 years",
+    type: "Wipes",
+    rating: 4.5,
+    reviews: 345,
+    inStock: true
+  },
+  {
+    id: 15,
+    name: "Pampers Baby Diapers",
+    price: 200,
+    image: "https://www.quickpantry.in/cdn/shop/products/pampers-baby-dry-pants-large-9-14-kg-quick-pantry.jpg?v=1710539045",
+    description: "Pampers Baby Dry Pants Large (9-14 kg). 12-hour protection with 3 Extra Absorb Channels.",
+    category: "essentials",
+    ageGroup: "6-18 months",
+    type: "Diapers",
+    rating: 4.8,
+    reviews: 678,
+    inStock: true
+  },
+  {
+    id: 16,
+    name: "Baby Walker",
+    price: 600,
+    image: "https://images-cdn.ubuy.co.in/6579bb7ec7956a59d2152dcb-bright-starts-adjustable-baby-walker.jpg",
+    description: "Bright Starts Adjustable Baby Walker with interactive toys and music. Helps baby learn to walk.",
+    category: "essentials",
+    ageGroup: "6-18 months",
+    type: "Walker",
+    rating: 4.7,
+    reviews: 189,
+    inStock: true
+  },
+  {
+    id: 17,
+    name: "Baby Sleeping Bag",
+    price: 800,
+    image: "https://assets.ajio.com/medias/sys_master/root/20240301/JU2h/65e1d7fd05ac7d77bb8fa3c8/-473Wx593H-467125116-green-MODEL.jpg",
+    description: "Comfortable baby sleeping bag in green. Safe and cozy sleep solution for babies.",
+    category: "essentials",
+    ageGroup: "0-12 months",
+    type: "Sleeping Bag",
+    rating: 4.6,
+    reviews: 156,
+    inStock: true
+  },
+
+  // TOYS FOR KIDS
+  {
+    id: 18,
+    name: "Cute Baby Dino Plush Toy",
+    price: 150,
+    image: "https://5.imimg.com/data5/ECOM/Default/2024/3/401506225/RV/GD/FJ/94639386/cute-baby-dino-plush-toy-768.jpg",
+    description: "Adorable baby dinosaur plush toy. Soft and cuddly companion for kids who love dinosaurs.",
+    category: "toys",
+    ageGroup: "1-6 years",
+    type: "Stuffed Animal",
+    rating: 4.8,
+    reviews: 234,
+    inStock: true
+  },
+  {
+    id: 19,
+    name: "Colorful Stacking Rings",
+    price: 90,
+    image: "https://www.manhattantoy.com/cdn/shop/products/y09ydoqdjmgjx8meu9b9.jpg?v=1590504674&width=900",
+    description: "Classic stacking rings toy with vibrant colors. Helps develop hand-eye coordination and motor skills.",
+    category: "toys",
+    ageGroup: "6 months-3 years",
+    type: "Educational",
+    rating: 4.7,
+    reviews: 189,
+    inStock: true
+  },
+  {
+    id: 20,
+    name: "Musical Piano Toy",
+    price: 130,
+    image: "https://toyshine.in/cdn/shop/files/HY678-E_B_480x480@2x.jpg?v=1700038034",
+    description: "Interactive musical piano with colorful keys and fun sounds. Perfect for developing musical skills.",
+    category: "toys",
+    ageGroup: "1-4 years",
+    type: "Musical",
+    rating: 4.8,
+    reviews: 267,
+    inStock: true
+  },
+  {
+    id: 21,
+    name: "Puzzle Game Set",
+    price: 100,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIPTTxa7ApwVKNu1yuk76Xrmyuidh-FMzUYg&s",
+    description: "Educational puzzle set with colorful pieces. Helps develop problem-solving and cognitive skills.",
+    category: "toys",
+    ageGroup: "2-6 years",
+    type: "Educational",
+    rating: 4.6,
+    reviews: 198,
+    inStock: true
+  },
+  {
+    id: 22,
+    name: "Baby Rattle",
+    price: 50,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7wnk0oXe-s3dXpBR2OW69vy0OEnEmuhxNsw&s",
+    description: "Colorful baby rattle with gentle sounds. Perfect first toy for newborns and infants.",
+    category: "toys",
+    ageGroup: "0-12 months",
+    type: "Rattle",
+    rating: 4.7,
+    reviews: 145,
+    inStock: true
+  },
+  {
+    id: 23,
+    name: "Wooden Doll",
+    price: 70,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfdne__wf0s_Ubl2GUQz913SlFjQJeU15QrQ&s",
+    description: "Traditional wooden doll with beautiful craftsmanship. Safe and durable toy for imaginative play.",
+    category: "toys",
+    ageGroup: "2-8 years",
+    type: "Doll",
+    rating: 4.5,
+    reviews: 123,
+    inStock: true
+  },
+  {
+    id: 24,
+    name: "Toy Telephone",
+    price: 150,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwpz5oQH8gstqMu1Y5COZ1X7fubHWxMqUobg&s",
+    description: "Classic toy telephone with rotary dial. Encourages pretend play and communication skills.",
+    category: "toys",
+    ageGroup: "1-5 years",
+    type: "Pretend Play",
+    rating: 4.4,
+    reviews: 167,
+    inStock: true
+  }
+]
